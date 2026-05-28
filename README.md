@@ -18,6 +18,8 @@ The extension contributes a default industrial monospace stack:
 
 `OCR A Extended`, `Share Tech Mono`, `Departure Mono`, `Cascadia Mono`, `Cascadia Code`, `Consolas`, `monospace`
 
+When any Industrial Microdesign variant is active, the extension applies that stack to the editor and terminal. You can also run **Industrial Microdesign: Apply Font Stack** from the Command Palette.
+
 For the closest match to the references, install **Share Tech Mono** or use Windows' **OCR A Extended** when available.
 
 ## Palette

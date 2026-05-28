@@ -18,6 +18,22 @@
       "editor.fontWeight": "500",
       "terminal.integrated.fontFamily": "'OCR A Extended', 'Share Tech Mono', 'Departure Mono', 'Cascadia Mono', 'Cascadia Code', Consolas, monospace"
     },
+    "configuration": {
+      "title": "Industrial Microdesign",
+      "properties": {
+        "industrialMicrodesign.applyFontAutomatically": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically apply the Industrial Microdesign font stack when an Industrial Microdesign theme is active."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "industrialMicrodesign.applyFont",
+        "title": "Industrial Microdesign: Apply Font Stack"
+      }
+    ],
     "themes": [
       {
         "label": "Industrial Microdesign",
