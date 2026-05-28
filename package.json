@@ -1,0 +1,39 @@
+{
+  "name": "industrial-microdesign",
+  "displayName": "Industrial Microdesign",
+  "description": "A pale drafting-paper VS Code theme with black machine typography and signal-orange operational accents.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "configurationDefaults": {
+      "editor.fontFamily": "'OCR A Extended', 'Share Tech Mono', 'Departure Mono', 'Cascadia Mono', 'Cascadia Code', Consolas, monospace",
+      "editor.fontLigatures": false,
+      "editor.fontWeight": "500",
+      "terminal.integrated.fontFamily": "'OCR A Extended', 'Share Tech Mono', 'Departure Mono', 'Cascadia Mono', 'Cascadia Code', Consolas, monospace"
+    },
+    "themes": [
+      {
+        "label": "Industrial Microdesign",
+        "uiTheme": "vs",
+        "path": "./themes/industrial-microdesign-color-theme.json"
+      },
+      {
+        "label": "Industrial Microdesign White",
+        "uiTheme": "vs",
+        "path": "./themes/industrial-microdesign-white-color-theme.json"
+      },
+      {
+        "label": "Industrial Microdesign Black",
+        "uiTheme": "vs-dark",
+        "path": "./themes/industrial-microdesign-black-color-theme.json"
+      }
+    ]
+  }
+}
