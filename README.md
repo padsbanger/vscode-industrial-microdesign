@@ -1,6 +1,6 @@
 # Industrial Microdesign
 
-A VS Code color theme family inspired by the `insp` folder references: pale drafting paper, dense black machine typography, orange signal markings, muted gray technical texture, and restrained industrial UI contrast.
+A VS Code color theme family inspired by Industrial Microdesign: pale drafting paper, dense black machine typography, orange signal markings, muted gray technical texture, and restrained industrial UI contrast.
 
 ## Variants
 
